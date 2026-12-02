@@ -2,7 +2,7 @@ module sensorbundle
 
 go 1.26.10
 
-require go.viam.com/rdk v1.17.0
+require go.viam.com/rdk v1.18.0
 
 require (
 	cel.dev/expr v0.25.3 // indirect
